@@ -8,7 +8,7 @@ into working projects.
 
 | Project | Description | Tech |
 |---|---|---|
-| [Smart Video Montage]([#](https://github.com/DimaGoldberg/smile-montage-maker)) | Automatically builds a video montage from raw footage: detects smiles, clusters people by face, and exports an edit timeline that opens in Adobe Premiere | Python, DeepFace, XMEML |
+| [Smart Video Montage](https://github.com/DimaGoldberg/smile-montage-maker) | Automatically builds a video montage from raw footage: detects smiles, clusters people by face, and exports an edit timeline that opens in Adobe Premiere | Python, DeepFace, XMEML |
 | [Moto Combat Racer](#) | 3D motorbike combat racing game in a single HTML file, with a custom WebGL renderer, synthesized sound and AI-driven opponents | JavaScript, WebGL, Web Audio |
 | [Isometric RPG](#) | Isometric role-playing game with boss fights, an upgrade system and save/load | JavaScript, HTML5 Canvas |
 | [Mosquito Invaders](#) | A Space Invaders take, with mosquitoes | JavaScript, HTML5 |
