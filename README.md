@@ -8,16 +8,14 @@ into working projects.
 
 | Project | Description | Tech |
 |---|---|---|
-| [Smart Video Montage](https://github.com/DimaGoldberg/smile-montage-maker) | Automatically builds a video montage from raw footage: detects smiles, clusters people by face, and exports an edit timeline that opens in Adobe Premiere | Python, DeepFace, XMEML |
-| [Moto Combat Racer](#) | 3D motorbike combat racing game in a single HTML file, with a custom WebGL renderer, synthesized sound and AI-driven opponents | JavaScript, WebGL, Web Audio |
-| [Isometric RPG](#) | Isometric role-playing game with boss fights, an upgrade system and save/load | JavaScript, HTML5 Canvas |
-| [Mosquito Invaders](#) | A Space Invaders take, with mosquitoes | JavaScript, HTML5 |
-| [Coin Dozer](#) | Arcade coin-pusher game | JavaScript, HTML5 |
-| [Expense Dashboard](#) | Automates credit card statement downloads and turns them into an interactive spending dashboard | Python, Playwright, Netlify |
-| [AI Agent Harness Setup](#) | Notes and configuration for running a self-hosted AI agent harness in Docker on WSL2, with calendar integration | Docker, WSL2, Claude |
+| [ISP Pipeline](https://github.com/DimaGoldberg/ISP_Pipeline) | A readable camera image signal processor with a physically based synthetic sensor, so every stage is scored against the exact signal it should recover. Config-driven, with bit-accurate fixed-point blocks, a bit-width sweep, MTF sharpness measurement and an interactive explorer | Python, NumPy, YAML |
+| [Smile Montage Maker](https://github.com/DimaGoldberg/smile-montage-maker) | Automatic event video editing: finds the best smiling moments, never shows the same person twice in a row, cuts to the song's beats, and exports an editable Premiere timeline plus a rendered video | Python, DeepFace, FaceNet, FFmpeg |
+| [Yad2 Apartment Alerts](https://github.com/DimaGoldberg/yad2-whatsapp-agent) | A personal bot that watches real-estate searches, alerts on new listings, scores how good a deal each one is, tracks price history and sends daily reports | Python, Patchright, Telegram, WhatsApp |
+| [Dusk Raid](https://github.com/DimaGoldberg/dusk-raid) | A one-thumb, top-down jet shooter for mobile, flown over five 3D landscapes, with boss fights and an upgrade shop | Godot 4, GDScript |
+| [Luna](https://github.com/DimaGoldberg/luna) | A 3D take on Space Invaders with a hangar shop and weapon upgrades; every model and sound is generated in code | JavaScript, Three.js |
 
 ## Tools I use
 
-C++ · Python · MATLAB · JavaScript · AI agents
+C++ · Python · MATLAB · JavaScript · Godot · AI agents
 
 📍 Tel Aviv
