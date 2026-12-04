@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Dmitry 👋
 
 Imaging and computer vision engineer with 16 years in CMOS image sensors,
