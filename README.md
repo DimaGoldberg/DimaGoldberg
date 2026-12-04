@@ -1,4 +1,4 @@
-# Hi, I'm Dmitry 👋
+# Hi, I'm Dima 👋
 
 Imaging and computer vision engineer with 16 years in CMOS image sensors,
 ISP algorithms and image quality. I love playing with AI and turning ideas
